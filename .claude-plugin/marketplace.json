@@ -89,6 +89,15 @@
       }
     },
     {
+      "name": "data-workers",
+      "displayName": "Data Workers",
+      "source": "./partner-built/data-workers",
+      "description": "Trace lineage, audit data quality, and root-cause data incidents with the open-source Data Workers agent swarm — a local MCP server with 160+ data-engineering tools that runs on sample data until you connect Snowflake, BigQuery, or Databricks.",
+      "author": {
+        "name": "Data Workers, Inc."
+      }
+    },
+    {
       "name": "common-room",
       "displayName": "Common Room",
       "source": "./partner-built/common-room",
